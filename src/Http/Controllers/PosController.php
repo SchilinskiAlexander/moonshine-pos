@@ -12,6 +12,7 @@ use Illuminate\Validation\Rule;
 use Illuminate\View\View;
 use SchilinskiAlexander\MoonShineInventory\Models\Batch;
 use SchilinskiAlexander\MoonShinePos\Models\Sale;
+use SchilinskiAlexander\MoonShinePos\Support\PaymentMethods;
 use SchilinskiAlexander\MoonShinePos\Support\PosCheckout;
 use SchilinskiAlexander\MoonShineShop\Support\Price;
 
@@ -46,7 +47,7 @@ final class PosController extends Controller
 
         return view('moonshine-pos::pos.index', [
             'batches' => $batches,
-            'paymentMethods' => (array) config('moonshine-pos.payment_methods', []),
+            'paymentMethods' => PaymentMethods::all(),
             'allowNegative' => (bool) config('moonshine-inventory.allow_negative', false),
             'recent' => Sale::query()->latest('id')->limit(5)->get(),
         ]);
@@ -76,7 +77,7 @@ final class PosController extends Controller
             'small_business' => (bool) config('moonshine-invoices.seller.small_business', false),
             'customer' => trim($data['first_name'].' '.$data['last_name']),
             'email' => $data['email'],
-            'payment' => (string) config('moonshine-pos.payment_methods.'.$data['payment_method']),
+            'payment' => PaymentMethods::label((string) $data['payment_method']),
         ]);
     }
 

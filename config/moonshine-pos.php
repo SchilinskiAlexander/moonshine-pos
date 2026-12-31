@@ -16,13 +16,14 @@ return [
     /*
     | Zahlarten am Stand. Alle gelten als sofort bezahlt (die Ware wird
     | übergeben), die Rechnung wird direkt als bezahlt ausgestellt.
-    | Kennung => Bezeichnung auf Rechnung und in der Bestellung.
+    | Kennung => Bezeichnung auf Rechnung und in der Bestellung;
+    | null = Übersetzung `moonshine-pos::pos.methods.<Kennung>`.
     */
     'payment_methods' => [
-        'pos_cash' => 'Bar',
-        'pos_card' => 'EC-/Kreditkarte',
-        'pos_paypal' => 'PayPal',
-        'pos_transfer' => 'Überweisung (Vorkasse)',
+        'pos_cash' => null,
+        'pos_card' => null,
+        'pos_paypal' => null,
+        'pos_transfer' => null,
     ],
 
     /*

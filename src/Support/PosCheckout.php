@@ -128,7 +128,7 @@ final class PosCheckout
             $calculation = $this->calculate($data['lines']);
 
             $method = $data['payment_method'];
-            $methodTitle = (string) config('moonshine-pos.payment_methods.'.$method, $method);
+            $methodTitle = PaymentMethods::label($method, 'de');
             $email = mb_strtolower(trim($data['email']));
             $billing = [
                 'first_name' => trim($data['first_name']),

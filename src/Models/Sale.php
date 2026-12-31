@@ -8,6 +8,7 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Support\Carbon;
 use SchilinskiAlexander\MoonShineInvoices\Models\Invoice;
+use SchilinskiAlexander\MoonShinePos\Support\PaymentMethods;
 use SchilinskiAlexander\MoonShineShop\Models\Order;
 
 /**
@@ -71,6 +72,6 @@ class Sale extends Model
 
     public function paymentTitle(): string
     {
-        return (string) (config('moonshine-pos.payment_methods.'.$this->payment_method) ?? $this->payment_method);
+        return PaymentMethods::label((string) $this->payment_method);
     }
 }

@@ -18,6 +18,12 @@ return [
     'search' => 'Search: name, SKU, batch',
     'email_hint' => 'The invoice is sent here.',
     'payment' => 'Payment method',
+    'methods' => [
+        'pos_cash' => 'Cash',
+        'pos_card' => 'Debit/credit card',
+        'pos_paypal' => 'PayPal',
+        'pos_transfer' => 'Bank transfer (prepaid)',
+    ],
     'note' => 'Note (optional)',
     'note_placeholder' => 'Shown on the order, not on the invoice',
     'total' => 'Total',

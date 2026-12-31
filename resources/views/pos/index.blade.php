@@ -115,7 +115,7 @@
         <div class="bar-inner">
             <div class="total">
                 <small id="bar-count">{{ __('moonshine-pos::pos.total') }}</small>
-                <strong id="total">0,00 €</strong>
+                <strong id="total">{{ Price::format(0) }}</strong>
             </div>
             <button type="button" class="btn btn-primary" id="preview-btn" disabled>
                 {{ __('moonshine-pos::pos.preview') }}

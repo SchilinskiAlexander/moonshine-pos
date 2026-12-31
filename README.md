@@ -5,6 +5,10 @@
 **Selling at a stand** for the MoonShine shop: create an invoice on your phone and email it to the customer right away.
 Builds on `moonshine-shop` (orders), `moonshine-invoices` (invoice PDF) and `moonshine-inventory` (batches, stock).
 
+![moonshine-pos: Screenshot 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-pos/main/docs/images/pos.png)
+
+![moonshine-pos: Screenshot 2](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-pos/main/docs/images/pos-sales.png)
+
 ## Workflow
 
 1. Admin → Point of sale → **Open point of sale** (or directly `/admin/kasse`, on the phone as a bookmark/home screen icon).
@@ -27,7 +31,7 @@ you can see whether it went out. Failed emails can be resent on the result page.
 | Key | Default | Meaning |
 |---|---|---|
 | `path` | `kasse` | Path below the admin prefix |
-| `payment_methods` | cash, card, PayPal, bank transfer | identifier => label |
+| `payment_methods` | cash, card, PayPal, bank transfer | identifier => label; `null` = package translation |
 | `create_customers` (`POS_CREATE_CUSTOMERS`) | true | Match/create customer account |
 | `bcc` (`POS_BCC`) | – | Copy of every invoice email |
 | `complete_orders` | true | Complete the order directly |

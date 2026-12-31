@@ -5,6 +5,10 @@
 **Verkauf am Stand** für den MoonShine-Shop: Rechnung am Handy erstellen und dem Kunden sofort per Mail schicken.
 Baut auf `moonshine-shop` (Bestellungen), `moonshine-invoices` (Rechnungs-PDF) und `moonshine-inventory` (Chargen, Bestand) auf.
 
+![moonshine-pos: Bildschirmfoto 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-pos/main/docs/images/pos.png)
+
+![moonshine-pos: Bildschirmfoto 2](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-pos/main/docs/images/pos-sales.png)
+
 ## Ablauf
 
 1. Admin → Kasse → **Kasse öffnen** (oder direkt `/admin/kasse`, am Handy als Lesezeichen/Startbildschirm).
@@ -27,7 +31,7 @@ sichtbar ist, ob sie angekommen ist. Fehlgeschlagene Mails lassen sich auf der E
 | Schlüssel | Standard | Bedeutung |
 |---|---|---|
 | `path` | `kasse` | Pfad unter dem Admin-Präfix |
-| `payment_methods` | Bar, Karte, PayPal, Überweisung | Kennung => Bezeichnung |
+| `payment_methods` | Bar, Karte, PayPal, Überweisung | Kennung => Bezeichnung; `null` = Übersetzung des Pakets |
 | `create_customers` (`POS_CREATE_CUSTOMERS`) | true | Kundenkonto zuordnen/anlegen |
 | `bcc` (`POS_BCC`) | – | Kopie jeder Rechnungsmail |
 | `complete_orders` | true | Bestellung direkt abschließen |

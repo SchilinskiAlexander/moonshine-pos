@@ -5,6 +5,10 @@
 **Продажа на стенде** для магазина MoonShine: создайте счет на телефоне и сразу отправьте его клиенту по электронной почте.
 Основан на `moonshine-shop` (заказы), `moonshine-invoices` (счет в PDF) и `moonshine-inventory` (партии, остатки).
 
+![moonshine-pos: Снимок экрана 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-pos/main/docs/images/pos.png)
+
+![moonshine-pos: Снимок экрана 2](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-pos/main/docs/images/pos-sales.png)
+
 ## Порядок работы
 
 1. Админ-панель → «Касса» → **«Открыть кассу»** (или напрямую `/admin/kasse`, на телефоне как закладка или значок на главном экране).
@@ -27,7 +31,7 @@
 | Ключ | По умолчанию | Значение |
 |---|---|---|
 | `path` | `kasse` | Путь после префикса админ-панели |
-| `payment_methods` | наличные, карта, PayPal, банковский перевод | идентификатор => название |
+| `payment_methods` | наличные, карта, PayPal, банковский перевод | идентификатор => название; `null` = перевод из пакета |
 | `create_customers` (`POS_CREATE_CUSTOMERS`) | true | Сопоставлять или создавать личный кабинет |
 | `bcc` (`POS_BCC`) | – | Копия каждого письма со счетом |
 | `complete_orders` | true | Сразу завершать заказ |

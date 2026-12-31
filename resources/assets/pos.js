@@ -28,7 +28,7 @@
     /** @type {Map<number, number>} Charge => Menge, in Reihenfolge der Auswahl */
     const cart = new Map();
 
-    const euro = new Intl.NumberFormat('de-DE', { style: 'currency', currency: 'EUR' });
+    const euro = new Intl.NumberFormat(document.documentElement.lang || 'de-DE', { style: 'currency', currency: 'EUR' });
     const money = (cents) => euro.format(cents / 100);
 
     const esc = (value) => String(value ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));

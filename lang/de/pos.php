@@ -18,6 +18,12 @@ return [
     'search' => 'Suchen: Name, Artikelnr., Charge',
     'email_hint' => 'Hierhin geht die Rechnung.',
     'payment' => 'Zahlart',
+    'methods' => [
+        'pos_cash' => 'Bar',
+        'pos_card' => 'EC-/Kreditkarte',
+        'pos_paypal' => 'PayPal',
+        'pos_transfer' => 'Überweisung (Vorkasse)',
+    ],
     'note' => 'Notiz (optional)',
     'note_placeholder' => 'Erscheint in der Bestellung, nicht auf der Rechnung',
     'total' => 'Gesamt',
